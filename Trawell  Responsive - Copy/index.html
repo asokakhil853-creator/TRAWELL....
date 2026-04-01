@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Discover stunning island getaways, adventurous camping trips, and scenic road trips with TraWell. Your ultimate guide to wonderful islands and nature relaxation.">
+  <meta name="keywords" content="travel, island, camping, adventure, road trip, nature, relaxation, TraWell, tourism">
+  <meta name="author" content="TraWell Team">
+  <meta name="theme-color" content="#2996E9">
+
+  <!-- Resource Hints -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="https://cdn-icons-png.flaticon.com">
+
+  <!-- Font Optimization -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Preload LCP (First Video Poster) -->
+  <link rel="preload" as="image"
+    href="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=60&w=800">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "TraWell",
+    "description": "Premium travel experiences for islands, camping, and adventures.",
+    "url": "https://trawell.example.com/",
+    "logo": "https://www.onlinelogomaker.com/blog/wp-content/uploads/2017/09/travel-logo-design.jpg"
+  }
+  </script>
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trawell.example.com/">
+  <meta property="og:title" content="TraWell - Explore Wonderful Islands & Adventures">
+  <meta property="og:description"
+    content="Discover stunning island getaways, adventurous camping trips, and scenic road trips with TraWell.">
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&q=80&w=1200">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="TraWell - Explore Wonderful Islands & Adventures">
+  <meta property="twitter:description"
+    content="Discover stunning island getaways, adventurous camping trips, and scenic road trips with TraWell.">
+
+  <title>TraWell - Explore Wonderful Islands & Adventures</title>
+
+  <link rel="icon" href="https://www.onlinelogomaker.com/blog/wp-content/uploads/2017/09/travel-logo-design.jpg">
+  <link rel="canonical" href="https://trawell.example.com/">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header
+    class="position-absolute top-0 start-0 w-100 d-flex justify-content-between align-items-center px-4 px-lg-5 py-3">
+    <a href="/" class="brand text-white text-uppercase fw-bold fs-4 text-decoration-none"
+      aria-label="TraWell Home">TraWell</a>
+
+    <button class="menu-btn d-lg-none" aria-label="Toggle Navigation Menu" aria-expanded="false"></button>
+
+    <nav class="navigation d-lg-flex" aria-label="Main Navigation">
+      <div class="navigation-items d-flex">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#explore">Explore</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="home d-flex flex-column align-items-start px-4 px-lg-5 pt-5 pb-5">
+
+    <!-- Videos (Smart Preloading) -->
+    <video class="video-slide active" src="/videos/1.mp4" autoplay muted loop playsinline preload="auto"
+      poster="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=60&w=800"></video>
+    <video class="video-slide" src="/videos/2.mp4" autoplay muted loop playsinline preload="metadata"
+      poster="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&q=60&w=800"></video>
+    <video class="video-slide" src="/videos/3.mp4" autoplay muted loop playsinline preload="metadata"
+      poster="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=60&w=800"></video>
+    <video class="video-slide" src="/videos/4.mp4" autoplay muted loop playsinline preload="metadata"
+      poster="https://images.unsplash.com/photo-1464851707681-f9d5fdaccea8?auto=format&fit=crop&q=60&w=800"></video>
+    <video class="video-slide" src="/videos/5.mp4" autoplay muted loop playsinline preload="metadata"
+      poster="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=60&w=800"></video>
+
+    <!-- Content -->
+    <div class="content active position-relative">
+      <h1>Wonderful.<br><span>Island</span></h1>
+      <p>Discover the magic of a wonderful island where crystal-clear waters meet golden shores and lush landscapes.</p>
+      <button class="btn btn-light text-info px-4 py-2 read-more-btn" id="readMoreBtn-island" data-bs-toggle="collapse"
+        data-bs-target="#packages-island" aria-expanded="false">
+        Read More
+      </button>
+    </div>
+
+
+
+    <div class="content position-relative">
+      <h1>Camping.<br><span>Enjoy</span></h1>
+      <p>Set up camp under open skies, explore wild trails, and reconnect with nature.</p>
+      <button class="btn btn-light text-info px-4 py-2 read-more-btn" id="readMoreBtn-camping" data-bs-toggle="collapse"
+        data-bs-target="#packages-camping">
+        Read More
+      </button>
+    </div>
+
+
+
+
+    <div class="content position-relative">
+      <h1>Adventures.<br><span>Off Road</span></h1>
+      <p>Conquer rugged terrain and explore paths where ordinary journeys end.</p>
+      <button class="btn btn-light text-info px-4 py-2 read-more-btn" id="readMoreBtn-offroad" data-bs-toggle="collapse"
+        data-bs-target="#packages-offroad">
+        Read More
+      </button>
+    </div>
+
+
+
+
+    <div class="content position-relative">
+      <h1>Road Trip.<br><span>Together</span></h1>
+      <p>Share laughter, scenic routes, and unforgettable moments together.</p>
+      <button class="btn btn-light text-info px-4 py-2 read-more-btn" id="readMoreBtn-roadtrip"
+        data-bs-toggle="collapse" data-bs-target="#packages-roadtrip">
+        Read More
+      </button>
+    </div>
+
+
+
+    <div class="content position-relative">
+      <h1>Feel Nature.<br><span>Relax</span></h1>
+      <p>Slow down and reconnect with peace, balance, and the natural world.</p>
+      <button class="btn btn-light text-info px-4 py-2 read-more-btn" id="readMoreBtn-nature" data-bs-toggle="collapse"
+        data-bs-target="#packages-nature">
+        Read More
+      </button>
+    </div>
+
+
+    <!-- Social Icons -->
+    <div class="media-icons">
+      <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Visit our Facebook page">
+        <img src="https://cdn-icons-png.flaticon.com/128/5968/5968764.png" alt="Facebook" width="25" height="25">
+      </a>
+      <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Visit our Instagram page">
+        <img src="https://cdn-icons-png.flaticon.com/128/4138/4138124.png" alt="Instagram" width="25" height="25">
+      </a>
+      <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Visit our Twitter page">
+        <img src="https://cdn-icons-png.flaticon.com/128/5969/5969020.png" alt="Twitter" width="25" height="25">
+      </a>
+    </div>
+
+    <!-- Slider Dots -->
+    <div class="slider-navigation" role="group" aria-label="Carousel Navigation">
+      <button class="carousel-arrow left-arrow" aria-label="Previous Slide">&#10094;</button>
+      <button class="nav-btn active" aria-label="Go to Slide 1"></button>
+      <button class="nav-btn" aria-label="Go to Slide 2"></button>
+      <button class="nav-btn" aria-label="Go to Slide 3"></button>
+      <button class="nav-btn" aria-label="Go to Slide 4"></button>
+      <button class="nav-btn" aria-label="Go to Slide 5"></button>
+      <button class="carousel-arrow right-arrow" aria-label="Next Slide">&#10095;</button>
+    </div>
+
+    <!-- cards repositioned here -->
+    <div class="collapse packages-section" id="packages-island">
+      <div class="container">
+        <h2 class="text-white text-center mb-4 d-none">Island Packages</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=400"
+                alt="Beautiful Maldives crystal water" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Maldives</h3>
+                <p class="text-info fw-bold">Rs.30,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?auto=format&fit=crop&q=80&w=400"
+                alt="Lakshadweep island scenery" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Lakshadweep</h3>
+                <p class="text-info fw-bold">Rs.25,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&q=80&w=400"
+                alt="Mauritius tropical beach" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Mauritius</h3>
+                <p class="text-info fw-bold">Rs.3,00,000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="collapse packages-section" id="packages-camping">
+      <div class="container">
+        <h2 class="text-white text-center mb-4 d-none">Camping Packages</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&q=80&w=400"
+                alt="Camping in the forest" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Forest Camp</h3>
+                <p class="text-info fw-bold">Rs.15,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&q=80&w=400"
+                alt="Mountain retreat campsite" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Mountain Retreat</h3>
+                <p class="text-info fw-bold">Rs.20,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1537225228614-56cc3556d7ed?auto=format&fit=crop&q=80&w=400"
+                alt="Tent under starry night" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Starry Night</h3>
+                <p class="text-info fw-bold">Rs.12,000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="collapse packages-section" id="packages-offroad">
+      <div class="container">
+        <h2 class="text-white text-center mb-4 d-none">Off Road Packages</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=400"
+                alt="Off-road vehicle on tracks" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Wild Tracks</h3>
+                <p class="text-info fw-bold">Rs.45,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&q=80&w=400"
+                alt="Desert safari adventure" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Desert Safari</h3>
+                <p class="text-info fw-bold">Rs.55,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1541443131876-44b03de101c5?auto=format&fit=crop&q=80&w=400"
+                alt="Mountain peak off-road trail" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Mountain Peak</h3>
+                <p class="text-info fw-bold">Rs.60,000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="collapse packages-section" id="packages-roadtrip">
+      <div class="container">
+        <h2 class="text-white text-center mb-4 d-none">Road Trip Packages</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1464851707681-f9d5fdaccea8?auto=format&fit=crop&q=80&w=400"
+                alt="Scenic coastal drive" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Coastal Drive</h3>
+                <p class="text-info fw-bold">Rs.35,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=400"
+                alt="Open highway road trip" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Highway Run</h3>
+                <p class="text-info fw-bold">Rs.28,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1506012787146-f92b2d7d6d96?auto=format&fit=crop&q=80&w=400"
+                alt="Beautiful scenic route" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Scenic Route</h3>
+                <p class="text-info fw-bold">Rs.32,000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="collapse packages-section" id="packages-nature">
+      <div class="container">
+        <h2 class="text-white text-center mb-4 d-none">Nature Packages</h2>
+        <div class="row g-4 justify-content-center">
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80&w=400"
+                alt="Lush green forest" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Green Forest</h3>
+                <p class="text-info fw-bold">Rs.10,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&q=80&w=400"
+                alt="Pure serenity nature scene" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Pure Serenity</h3>
+                <p class="text-info fw-bold">Rs.18,000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-10 col-sm-6 col-md-4 col-lg-3">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&q=80&w=400"
+                alt="Mountain breeze scenery" class="card-img-top" loading="lazy" width="400" height="250">
+              <div class="card-body text-center">
+                <h3 class="card-title h6">Mountain Breeze</h3>
+                <p class="text-info fw-bold">Rs.22,000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const menuBtn = document.querySelector(".menu-btn");
+    const navigation = document.querySelector(".navigation");
+
+    menuBtn.addEventListener("click", () => {
+      menuBtn.classList.toggle("active");
+      navigation.classList.toggle("active");
+    });
+
+    const btns = document.querySelectorAll(".nav-btn");
+    const slides = document.querySelectorAll(".video-slide");
+    const contents = document.querySelectorAll(".content");
+    const packageSections = document.querySelectorAll(".packages-section");
+
+    function slideNav(index) {
+      btns.forEach(b => b.classList.remove("active"));
+      slides.forEach(s => s.classList.remove("active"));
+      contents.forEach(c => c.classList.remove("active"));
+
+      btns[index].classList.add("active");
+      slides[index].classList.add("active");
+      contents[index].classList.add("active");
+
+      // Auto-collapse any open package sections when slide changes
+      packageSections.forEach(section => {
+        const bsCollapse = bootstrap.Collapse.getInstance(section);
+        if (bsCollapse) {
+          bsCollapse.hide();
+        }
+      });
+    }
+
+    btns.forEach((btn, i) => {
+      btn.addEventListener("click", () => slideNav(i));
+    });
+
+    let currentIndex = 0;
+    const totalSlides = slides.length;
+
+    document.querySelector(".right-arrow").addEventListener("click", () => {
+      currentIndex = (currentIndex + 1) % totalSlides;
+      slideNav(currentIndex);
+    });
+
+    document.querySelector(".left-arrow").addEventListener("click", () => {
+      currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+      slideNav(currentIndex);
+    });
+
+    packageSections.forEach(section => {
+      const sectionId = section.getAttribute('id');
+      const btn = document.querySelector(`[data-bs-target="#${sectionId}"]`);
+
+      section.addEventListener("shown.bs.collapse", () => {
+        btn.innerText = "Read Less";
+        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      section.addEventListener("hidden.bs.collapse", () => {
+        btn.innerText = "Read More";
+      });
+    });
+  </script>
+
+
+</body>
+
+</html>
